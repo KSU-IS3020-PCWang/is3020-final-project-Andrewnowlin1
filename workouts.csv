@@ -1,0 +1,5 @@
+id,date,split_day,exercise,sets,reps,weight_lbs,volume_lbs,duration_min
+1,2026-11-08,Push,Bench Press,3,9,315.0,8505.0,0.0
+2,2026-11-09,Pull,Barbell Row,4,10,185.0,7400.0,0.0
+3,2026-11-10,Legs,Back Squat,4,8,275.0,8800.0,0.0
+4,2026-11-11,Cardio,Incline Treadmill,0,0,0.0,0.0,30.0
